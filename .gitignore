@@ -4,3 +4,7 @@ env/
 __pycache__/
 *.pyc
 coffebaristaagent/__pycache__/
+coffebaristaagent/barista.db
+coffebaristaagent/chroma_db/
+.pytest_cache/
+.DS_Store
